@@ -1,5 +1,7 @@
 # 🚀 Clean-Project Initializer CLI
 
+![Project Demo](banan.gif)
+
 > **Create clean project structures with empty files — start coding from scratch in seconds.**
 
 A lightweight, interactive CLI tool that scaffolds new projects with a proper folder structure, language-specific `.gitignore`, and Git initialization — all with **empty (0-byte) files** so you can start writing code from a clean slate.
